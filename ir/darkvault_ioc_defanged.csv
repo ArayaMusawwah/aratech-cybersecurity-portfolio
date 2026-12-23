@@ -1,0 +1,8 @@
+type,indicator_defanged,role
+ipv4_attacker,192[.]0[.]2[.]118,Web recon and exploitation source
+ipv4_c2,203[.]0[.]113[.]89,Dropper (:9090) and C2 controller (:8443)
+domain_c2,telemetry-sync-node[.]test,C2 DNS resolution
+url_dropper,hxxp://telemetry-sync-node[.]test:9090/dist/dv_sync_client.sh,Dropper script
+user_agent,DarkVault-Sync/3.4 (Linux x86_64),C2 beacon and exfiltration agent
+ransom_note,HOW_TO_DECRYPT_DARKVAULT.txt,Campaign DARKVAULT-2026-4408 (2.0 BTC)
+lateral_targets,10.30.40.23-26 (TCP 22/445),Internal SYN scan targets

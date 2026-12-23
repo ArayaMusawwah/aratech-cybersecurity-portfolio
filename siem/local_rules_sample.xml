@@ -1,0 +1,18 @@
+<!-- Sample Defensive Wazuh Custom Rules (Sanitized Portfolio Reference) -->
+<group name="web,appsec,aratech,">
+  <rule id="100101" level="8">
+    <field name="uri" type="pcre2">(?i)(union\s+select|or\s+1=1|%27\s*or)</field>
+    <description>Aratech Labs: Potential SQL Injection pattern in URI parameter</description>
+    <mitre><id>T1190</id></mitre>
+  </rule>
+  <rule id="100102" level="8">
+    <field name="uri" type="pcre2">(\.\./|%2e%2e%2f)</field>
+    <description>Aratech Labs: Potential Directory Traversal / LFI attempt</description>
+    <mitre><id>T1083</id></mitre>
+  </rule>
+  <rule id="100109" level="10">
+    <field name="uri" type="pcre2">(?i)^/encryptionkeys(/|$)</field>
+    <description>Aratech Labs: Sensitive credentials/keys access attempt on /encryptionkeys</description>
+    <mitre><id>T1552.001</id><id>T1552.004</id></mitre>
+  </rule>
+</group>
